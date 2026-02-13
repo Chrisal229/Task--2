@@ -1,0 +1,10 @@
+Phishing Indicators Found:
+
+1. Sender email is fake (paypa1 instead of paypal).
+2. Suspicious link ends with .ru domain.
+3. Urgent language used (24 hours suspension).
+4. Generic greeting (Dear Customer).
+5. Tries to create fear to make user click link.
+
+Conclusion:
+This email is a phishing attempt designed to steal user credentials.

@@ -1,0 +1,17 @@
+Return-Path: <no-reply@micr0soft-support.com>
+Received: from unknown (185.234.217.12)
+From: Microsoft Support <no-reply@micr0soft-support.com>
+Reply-To: security-alert@outlook-verification.net
+Subject: Immediate Action Required - Password Expiration Notice
+
+Dear User,
+
+Your Microsoft 365 password will expire today.
+Failure to update your password will result in permanent account suspension.
+
+Update your password immediately:
+https://microsoft365-verification-login.secure-update.ru
+
+If you ignore this message, access to your email and services will be blocked.
+
+Microsoft Security Team
